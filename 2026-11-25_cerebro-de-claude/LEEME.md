@@ -20,7 +20,7 @@ Sin librerías: HTML, CSS y JavaScript con Canvas 2D y Web Audio. Para verla, do
 ├── js/                         ← FUNCIONAMIENTO (se cargan en este orden)
 │   ├── datos/
 │   │   ├── recuerdos.js        ★ LOS DATOS: categorías, colores y los recuerdos de partida
-│   │   └── recuerdos-automaticos.js  los recuerdos que Claude añade solo cada noche (se actualiza cada semana)
+│   │   └── recuerdos-automaticos.js  los recuerdos guardados en la base de datos (se actualiza cada domingo)
 │   │
 │   ├── cerebro/                pestaña CEREBRO
 │   │   ├── forma.js            forma del cerebro y conexiones entre neuronas
@@ -28,7 +28,7 @@ Sin librerías: HTML, CSS y JavaScript con Canvas 2D y Web Audio. Para verla, do
 │   │   ├── interaccion.js      tocar, buscar, línea de tiempo, leyenda, botones
 │   │   ├── sonido.js           música de fondo y notas de los disparos
 │   │   ├── preguntale.js       Claude responde y habla (solo dentro de Claude)
-│   │   ├── recuerdos-auto.js   recuerdos que se añaden solos cada noche (solo dentro de Claude)
+│   │   ├── recuerdos-auto.js   lee los recuerdos de la base de datos (solo dentro de Claude)
 │   │   └── modo-reel.js        modo reel, teclado y arranque
 │   │
 │   ├── mapa/                   pestaña MAPA DEL SISTEMA
