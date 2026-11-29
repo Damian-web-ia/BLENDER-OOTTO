@@ -5,13 +5,13 @@ const FASES=[
    ['vidIQ','Tendencias, vídeos virales de motor y sonidos de moda: con esto Claude responde a ChatGPT.',''],
    ['Búsqueda web','Lo que pega ahora en España: series, juegos, memes y fechas de temporada.','']]},
  {n:2,name:'Producción',sub:'Cómo se fabrica el vídeo',col:'#8fb3a0',tools:[
-   ['Ootto','Monta el reel: voces de Alex (Carlos) y Clod (Diego), música, efectos y subtítulos.',''],
-   ['Blender','Anima el reel 3D y la portada cada día a las 19:30, en tu PC.','en tu PC'],
+   ['Ootto','Pone la voz de Alex (Diego, acento de España; Clod no habla), música, efectos y subtítulos, y programa Instagram y YouTube.',''],
+   ['Blender','Plan A: cada día a las 19:30 hace en tu PC el despiece 3D de una pieza del coche (como los frenos y la rueda) y su portada.','en tu PC'],
    ['GitHub','Lleva los vídeos del PC a Ootto y guarda los prompts, la skill maestra y las lecciones de cada día.',''],
    ['Canva','Miniaturas para YouTube.','']]},
  {n:3,name:'Publicación',sub:'Sale a las 19:00, siempre en público',col:'#8ea6c4',tools:[
    ['Instagram','Reel diario a las 19:00, en público.','vía Ootto'],
-   ['YouTube Shorts','Reel diario a las 19:00, en público.','vía Ootto'],
+   ['YouTube Shorts','Reel diario a las 19:00 como Short (vertical, menos de 3 min) y público, para que cuente para monetizar. Ootto sube 3 al día y vidIQ hace de respaldo.','vía Ootto y vidIQ'],
    ['TikTok','Reel diario a las 19:00, en público, con comentarios.','vía vidIQ']]},
  {n:4,name:'Memoria y datos',sub:'Qué aprendemos para mañana',col:'#cfae68',tools:[
    ['Cerebro de Claude','Los recuerdos que se añaden solos cada noche (la otra pestaña).',''],

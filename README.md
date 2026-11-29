@@ -12,7 +12,7 @@ Aquí se guarda todo lo que hacemos para los vídeos de **EKORUEDAS** (taller de
 |---|---|---|---|
 | [`2026-11-24_personajes-3d/`](2026-11-24_personajes-3d/) | 24-11-2026 | Personajes 3D reutilizables (Clod, el robot) | Alex retirado el 27-11-2026 · ahora presenta Maite |
 | [`2026-11-25_video-jesko-koenigsegg/`](2026-11-25_video-jesko-koenigsegg/) | 25-11-2026 | Vídeo 3D de 60 s: "La caja de cambios imposible" (Koenigsegg Jesko) | Terminado con sonido en Ootto · sin publicar · render 4K a medias |
-| [`2026-11-25_cerebro-de-claude/`](2026-11-25_cerebro-de-claude/) | 25-11-2026 | Código de la página "Cerebro de Claude" (cerebro 3D + mapa del sistema) y su zip | Se actualiza solo cada domingo |
+| [`2026-11-25_cerebro-de-claude/`](2026-11-25_cerebro-de-claude/) | 25-11-2026 | Código de la página "Cerebro de Claude" (cerebro 3D + mapa del sistema) y su zip | Se actualiza solo cada domingo · Última actualización: 2026-11-29 |
 | [`estudio-3d/`](estudio-3d/) | desde 25-11-2026 | Modelos 3D de piezas y personajes (Maite, Clod v3), plantillas de montaje y scripts de render | Solo modelos y herramientas desde el 27-11-2026 |
 | [`reels-diarios/`](reels-diarios/) | 26-11-2026 | Reels diarios | Vacía desde el 27-11-2026 (tareas diarias borradas) |
 | [`skills/`](skills/) | desde 25-11-2026 | La skill maestra CGI 4K y la skill `ekoruedas-reel-3d` | Sin tarea diaria desde el 27-11-2026 |
